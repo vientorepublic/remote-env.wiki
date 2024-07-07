@@ -6,7 +6,7 @@
 
 # Hello!👋
 
-remote-env is [Dotenv](https://www.npmjs.com/package/dotenv) & System Environment Variables Server for Node.js.
+remote-env is [Dotenv](https://www.npmjs.com/package/dotenv) & System Environment Variables Server/Client for Node.js.
 
 It helps you share environment variables safely and conveniently in a distributed service environment.
 
